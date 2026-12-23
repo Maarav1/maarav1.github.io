@@ -1,13 +1,11 @@
-
 [
   {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.arina.cav",
-      "sha256_cert_fingerprints": [
-        "F1:18:00:B3:AD:7E:EC:A9:08:99:5F:EB:8E:CE:A2:53:C3:6B:C4:1D:5C:41:50:5B:D9:5D:B6:12:9C:6B:3E:A2"
-      ]
+      "sha256_cert_fingerprints":
+        ["9C:2F:B2:F1:82:E0:DB:90:CD:00:AF:58:02:F2:4B:A3:C0:39:A0:05:FA:20:3B:DB:7A:89:C3:14:38:AA:52:79"]
     }
   }
 ]
